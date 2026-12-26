@@ -1,0 +1,46 @@
+name: Publish verified developer preview
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'releases/v0.1.30a1.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release-0.1.30a1
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.repository == 'ALittleLov/music-core' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUTF8: '1'
+      SOURCE_DATE_EPOCH: '946684800'
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate source and build from the tested distribution
+        run: |
+          set -euo pipefail
+          python3 -S -m unittest discover -s tests
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -r requirements-dev.txt
+          .venv/bin/python tools/validate_schemas.py
+          .venv/bin/python tools/check_install.py --out dist
+          cp releases/v0.1.30a1.sha256 dist/SHA256SUMS
+          (cd dist && sha256sum -c SHA256SUMS)
+      - name: Publish v0.1.30a1 with verified assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release create v0.1.30a1 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --prerelease --title "Music Core v0.1.30a1 · Developer Preview" \
+            --notes-file releases/v0.1.30a1.md \
+            dist/music_core-0.1.30a1-py3-none-any.whl dist/music_core-0.1.30a1.tar.gz dist/SHA256SUMS
