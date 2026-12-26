@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.1",
+  "bundle_id": "fixture:harmonic-cycle",
+  "source_type": "symbolic_material",
+  "producer": {
+    "name": "Synthetic Chord Annotation",
+    "version": "0.1"
+  },
+  "media_ref": "synthetic-fixture-media",
+  "timebase": "seconds",
+  "coverage": {
+    "start": 0.0,
+    "end": 12.0
+  },
+  "granularity": {
+    "kind": "score_bar",
+    "resolution_ms": null
+  },
+  "observations": [
+    {
+      "observation_id": "obs-chords-001",
+      "observation_type": "chord_sequence",
+      "value": [
+        "I",
+        "I",
+        "I",
+        "I",
+        "IV",
+        "IV",
+        "I",
+        "I",
+        "V",
+        "IV",
+        "I",
+        "I"
+      ],
+      "target": "harmonic_layer",
+      "method": "Synthetic twelve-bar chord annotation",
+      "time_start": 0.0,
+      "time_end": 12.0
+    }
+  ],
+  "uncertainty": [
+    "Synthetic fixture only; not a real music analysis result."
+  ],
+  "limitations": [
+    "Synthetic chord sequence; not a real song."
+  ],
+  "derived_from": [],
+  "created_at": "2026-12-06T00:00:00Z"
+}

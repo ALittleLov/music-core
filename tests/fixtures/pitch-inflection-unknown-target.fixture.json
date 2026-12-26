@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.1",
+  "bundle_id": "fixture:pitch-inflection-unknown-target",
+  "source_type": "native_audio_perception",
+  "producer": {
+    "name": "Synthetic Native Audio Fixture",
+    "version": "0.1"
+  },
+  "media_ref": "synthetic-fixture-media",
+  "timebase": "seconds",
+  "coverage": {
+    "start": 0.0,
+    "end": 12.0
+  },
+  "granularity": {
+    "kind": "event",
+    "resolution_ms": 100
+  },
+  "observations": [
+    {
+      "observation_id": "obs-pitch-unknown",
+      "observation_type": "pitch_inflection",
+      "value": "Pitch inflection may be present, target not identified.",
+      "target": "unknown",
+      "method": "Synthetic fixture",
+      "time_start": 2.0,
+      "time_end": 2.4
+    }
+  ],
+  "uncertainty": [
+    "Synthetic fixture only; not a real music analysis result."
+  ],
+  "limitations": [
+    "Target identity intentionally unknown."
+  ],
+  "derived_from": [],
+  "created_at": "2026-12-06T00:00:00Z"
+}

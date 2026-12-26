@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.1",
+  "bundle_id": "fixture:rhythmic-organization-slice",
+  "source_type": "human_annotation",
+  "producer": {
+    "name": "Synthetic Rhythm Slice Annotator",
+    "version": "0.1"
+  },
+  "media_ref": "synthetic-rhythm-slice",
+  "timebase": "seconds",
+  "coverage": {
+    "start": 0.0,
+    "end": 32.0
+  },
+  "granularity": {
+    "kind": "phrase",
+    "resolution_ms": null
+  },
+  "observations": [
+    {
+      "observation_id": "r01",
+      "observation_type": "metrical_hierarchy",
+      "value": "synthetic beat hierarchy",
+      "target": "rhythmic_structure",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r02",
+      "observation_type": "accented_onset",
+      "value": "synthetic accented events",
+      "target": "rhythmic_part",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r03",
+      "observation_type": "paired_subdivision_timing",
+      "value": "synthetic unequal paired subdivision timing",
+      "target": "rhythmic_performance",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r04",
+      "observation_type": "rhythmic_layer_interaction",
+      "value": "synthetic two-layer interaction",
+      "target": "rhythmic_layer_relationship",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r05",
+      "observation_type": "concurrent_rhythm_patterns",
+      "value": "synthetic concurrent patterns",
+      "target": "multiple_rhythmic_parts",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r06",
+      "observation_type": "repeated_pattern_alignment",
+      "value": "synthetic repeated pattern",
+      "target": "musical_pattern",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r07",
+      "observation_type": "layer_activity",
+      "value": "synthetic layer entry/exit map",
+      "target": "musical_layers",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r08",
+      "observation_type": "section_sequence",
+      "value": "synthetic section sequence",
+      "target": "formal_structure",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r09",
+      "observation_type": "phrase_boundary_annotation",
+      "value": "synthetic phrase boundaries",
+      "target": "musical_phrase",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r10",
+      "observation_type": "alternating_phrase_sequence",
+      "value": "synthetic call/response phrases",
+      "target": "phrase_relationship",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r11",
+      "observation_type": "rhythmic_event_sequence",
+      "value": "synthetic rhythmic event sequence",
+      "target": "rhythmic_structure",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r12",
+      "observation_type": "part_event_sequence",
+      "source_type": "human_annotation",
+      "value": "synthetic event sequences for two separately identified rhythmic parts",
+      "target": "multiple_rhythmic_parts",
+      "method": "synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    },
+    {
+      "observation_id": "r13",
+      "observation_type": "onset_coincidence_map",
+      "source_type": "derived_relation",
+      "value": "synthetic onset proximity relation between two parts",
+      "target": "rhythmic_layer_relationship",
+      "method": "synthetic derived relation",
+      "time_start": 0.0,
+      "time_end": 32.0
+    }
+  ],
+  "uncertainty": [
+    "Synthetic fixture only; not a real music analysis."
+  ],
+  "limitations": [
+    "All observations are constructed to test interface compatibility, not to establish musical facts."
+  ],
+  "derived_from": [],
+  "created_at": "2026-12-06T00:00:00Z"
+}

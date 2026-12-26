@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.1",
+  "bundle_id": "fixture:meter-only",
+  "source_type": "human_annotation",
+  "producer": {
+    "name": "Synthetic Human Annotation",
+    "version": "0.1"
+  },
+  "media_ref": "synthetic-fixture-media",
+  "timebase": "seconds",
+  "coverage": {
+    "start": 0.0,
+    "end": 12.0
+  },
+  "granularity": {
+    "kind": "phrase",
+    "resolution_ms": null
+  },
+  "observations": [
+    {
+      "observation_id": "obs-meter-001",
+      "observation_type": "metrical_hierarchy",
+      "value": "Recurring beat grouping (synthetic example).",
+      "target": "rhythmic_structure",
+      "method": "Synthetic annotation",
+      "time_start": 0.0,
+      "time_end": 12.0
+    }
+  ],
+  "uncertainty": [
+    "Synthetic fixture only; not a real music analysis result."
+  ],
+  "limitations": [
+    "Synthetic fixture only."
+  ],
+  "derived_from": [],
+  "created_at": "2026-12-06T00:00:00Z"
+}

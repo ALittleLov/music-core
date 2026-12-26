@@ -1,0 +1,7 @@
+include README.md README.zh-CN.md pyproject.toml MANIFEST.in requirements-dev.txt
+include .gitattributes .gitignore .github/workflows/checks.yml
+include tools/*.py
+include tests/test_*.py tests/fixtures/*.fixture.json
+include music_core/data/SOURCES.md
+recursive-include music_core/data *.json
+global-exclude __pycache__ *.py[cod] .DS_Store

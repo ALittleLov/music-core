@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.1",
+  "bundle_id": "fixture:aggregate-rms",
+  "source_type": "engine_measurement",
+  "producer": {
+    "name": "Synthetic Engine Fixture",
+    "version": "0.1"
+  },
+  "media_ref": "synthetic-fixture-media",
+  "timebase": "seconds",
+  "coverage": {
+    "start": 0.0,
+    "end": 12.0
+  },
+  "granularity": {
+    "kind": "frame",
+    "resolution_ms": 100
+  },
+  "observations": [
+    {
+      "observation_id": "obs-rms-001",
+      "observation_type": "rms_frame",
+      "value": 0.18,
+      "unit": "normalized_amplitude",
+      "target": "full_mix",
+      "method": "Synthetic aggregate RMS measurement",
+      "time_start": 1.0,
+      "time_end": 1.5,
+      "uncertainty": "Aggregate mixed-signal measure.",
+      "raw_ref": "fixture:raw:rms-001"
+    }
+  ],
+  "uncertainty": [
+    "Synthetic fixture only; not a real music analysis result."
+  ],
+  "limitations": [
+    "Aggregate RMS does not identify a melodic line or pitch inflection."
+  ],
+  "derived_from": [],
+  "created_at": "2026-12-06T00:00:00Z"
+}

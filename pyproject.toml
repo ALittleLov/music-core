@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-core"
+version = "0.1.30a1"
+description = "Offline music reference and evidence checks for Python and local agents"
+classifiers = ["Development Status :: 3 - Alpha"]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+music-core = "music_core.cli:main"
+music-core-rpc = "music_core.rpc:main"
+
+[tool.setuptools]
+packages = ["music_core"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+music_core = [
+    "data/manifest.json",
+    "data/retrieval-glosses.json",
+    "data/knowledge/indexes/*.json",
+    "data/knowledge/records/*.json",
+    "data/knowledge/sources/*.json",
+    "data/schemas/*.json",
+    "data/SOURCES.md",
+]
